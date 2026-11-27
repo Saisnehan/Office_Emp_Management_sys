@@ -94,7 +94,7 @@ python manage.py migrate
 ```     
      
 ### 5. Run the Development Server   
-
+ 
 ```bash              
 python manage.py runserver
 ```
